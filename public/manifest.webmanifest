@@ -1,7 +1,7 @@
 {
-  "name": "VolleyStat",
-  "short_name": "VolleyStat",
-  "description": "Score, rotations et statistiques de volley",
+  "name": "Studio Griffons",
+  "short_name": "Studio Griffons",
+  "description": "Score, rotations et statistiques de volley des Griffons",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

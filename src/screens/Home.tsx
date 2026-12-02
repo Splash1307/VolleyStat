@@ -16,7 +16,7 @@ export const Home = () => {
     const blob = new Blob([exportData()], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `volleystat-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `studio-griffons-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
   };
@@ -34,7 +34,7 @@ export const Home = () => {
 
   return (
     <div className="page">
-      <Header title="VolleyStat" />
+      <Header title="Studio Griffons" />
       <main className="content">
         {ongoing.map((m) => {
           const w = setsWon(m);

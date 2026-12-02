@@ -16,7 +16,7 @@ export const Header = ({
         ‹
       </button>
     ) : (
-      <span className="topbar-logo">🏐</span>
+      <img className="topbar-logo" src="./icon-192.png" alt="" />
     )}
     <h1>{title}</h1>
     <div className="topbar-right">{right}</div>

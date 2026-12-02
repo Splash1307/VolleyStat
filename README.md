@@ -1,4 +1,4 @@
-# 🏐 VolleyStat
+# Studio Griffons
 
 Application mobile (web / PWA) pour suivre le score, les rotations et les statistiques d'un match de volley.
 Pas de compte : toutes les données restent sur le téléphone (avec export/import de sauvegarde).
